@@ -1,0 +1,177 @@
+[
+    {
+        "name": "ruin_1",
+        "notification": "Руины дали Science!",
+        "uniques": [
+            "Gain [10] [Science]"
+        ]
+    },
+    {
+        "name": "ruin_2",
+        "notification": "Руины дали Culture!",
+        "uniques": [
+            "Gain [11] [Culture]"
+        ]
+    },
+    {
+        "name": "ruin_3",
+        "notification": "Руины дали Gold!",
+        "uniques": [
+            "Gain [12] [Gold]"
+        ]
+    },
+    {
+        "name": "ruin_4",
+        "notification": "Руины дали Faith!",
+        "uniques": [
+            "Gain [13] [Faith]"
+        ]
+    },
+    {
+        "name": "ruin_5",
+        "notification": "Руины дали Production!",
+        "uniques": [
+            "Gain [14] [Production]"
+        ]
+    },
+    {
+        "name": "ruin_6",
+        "notification": "Руины дали Science!",
+        "uniques": [
+            "Gain [15] [Science]"
+        ]
+    },
+    {
+        "name": "ruin_7",
+        "notification": "Руины дали Culture!",
+        "uniques": [
+            "Gain [16] [Culture]"
+        ]
+    },
+    {
+        "name": "ruin_8",
+        "notification": "Руины дали Gold!",
+        "uniques": [
+            "Gain [17] [Gold]"
+        ]
+    },
+    {
+        "name": "ruin_9",
+        "notification": "Руины дали Faith!",
+        "uniques": [
+            "Gain [18] [Faith]"
+        ]
+    },
+    {
+        "name": "ruin_10",
+        "notification": "Руины дали Production!",
+        "uniques": [
+            "Gain [19] [Production]"
+        ]
+    },
+    {
+        "name": "ruin_11",
+        "notification": "Руины дали Science!",
+        "uniques": [
+            "Gain [20] [Science]"
+        ]
+    },
+    {
+        "name": "ruin_12",
+        "notification": "Руины дали Culture!",
+        "uniques": [
+            "Gain [21] [Culture]"
+        ]
+    },
+    {
+        "name": "ruin_13",
+        "notification": "Руины дали Gold!",
+        "uniques": [
+            "Gain [22] [Gold]"
+        ]
+    },
+    {
+        "name": "ruin_14",
+        "notification": "Руины дали Faith!",
+        "uniques": [
+            "Gain [23] [Faith]"
+        ]
+    },
+    {
+        "name": "ruin_15",
+        "notification": "Руины дали Production!",
+        "uniques": [
+            "Gain [24] [Production]"
+        ]
+    },
+    {
+        "name": "ruin_16",
+        "notification": "Руины дали Science!",
+        "uniques": [
+            "Gain [25] [Science]"
+        ]
+    },
+    {
+        "name": "ruin_17",
+        "notification": "Руины дали Culture!",
+        "uniques": [
+            "Gain [26] [Culture]"
+        ]
+    },
+    {
+        "name": "ruin_18",
+        "notification": "Руины дали Gold!",
+        "uniques": [
+            "Gain [27] [Gold]"
+        ]
+    },
+    {
+        "name": "ruin_19",
+        "notification": "Руины дали Faith!",
+        "uniques": [
+            "Gain [28] [Faith]"
+        ]
+    },
+    {
+        "name": "ruin_20",
+        "notification": "Руины дали Production!",
+        "uniques": [
+            "Gain [29] [Production]"
+        ]
+    },
+    {
+        "name": "ruin_21",
+        "notification": "Руины дали Science!",
+        "uniques": [
+            "Gain [30] [Science]"
+        ]
+    },
+    {
+        "name": "ruin_22",
+        "notification": "Руины дали Culture!",
+        "uniques": [
+            "Gain [31] [Culture]"
+        ]
+    },
+    {
+        "name": "ruin_23",
+        "notification": "Руины дали Gold!",
+        "uniques": [
+            "Gain [32] [Gold]"
+        ]
+    },
+    {
+        "name": "ruin_24",
+        "notification": "Руины дали Faith!",
+        "uniques": [
+            "Gain [33] [Faith]"
+        ]
+    },
+    {
+        "name": "ruin_25",
+        "notification": "Руины дали Production!",
+        "uniques": [
+            "Gain [34] [Production]"
+        ]
+    }
+]

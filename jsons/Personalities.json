@@ -1,0 +1,236 @@
+[
+    {
+        "name": "Личность 1",
+        "preferredVictoryType": "Domination",
+        "Military": 3,
+        "Aggressive": 5,
+        "War": 3,
+        "Commerce": 6,
+        "Diplomacy": 7
+    },
+    {
+        "name": "Личность 2",
+        "preferredVictoryType": "Domination",
+        "Military": 4,
+        "Aggressive": 6,
+        "War": 4,
+        "Commerce": 7,
+        "Diplomacy": 8
+    },
+    {
+        "name": "Личность 3",
+        "preferredVictoryType": "Domination",
+        "Military": 5,
+        "Aggressive": 7,
+        "War": 5,
+        "Commerce": 8,
+        "Diplomacy": 9
+    },
+    {
+        "name": "Личность 4",
+        "preferredVictoryType": "Domination",
+        "Military": 6,
+        "Aggressive": 8,
+        "War": 6,
+        "Commerce": 9,
+        "Diplomacy": 10
+    },
+    {
+        "name": "Личность 5",
+        "preferredVictoryType": "Domination",
+        "Military": 7,
+        "Aggressive": 9,
+        "War": 7,
+        "Commerce": 10,
+        "Diplomacy": 3
+    },
+    {
+        "name": "Личность 6",
+        "preferredVictoryType": "Domination",
+        "Military": 8,
+        "Aggressive": 10,
+        "War": 2,
+        "Commerce": 3,
+        "Diplomacy": 4
+    },
+    {
+        "name": "Личность 7",
+        "preferredVictoryType": "Domination",
+        "Military": 9,
+        "Aggressive": 3,
+        "War": 3,
+        "Commerce": 4,
+        "Diplomacy": 5
+    },
+    {
+        "name": "Личность 8",
+        "preferredVictoryType": "Domination",
+        "Military": 10,
+        "Aggressive": 4,
+        "War": 4,
+        "Commerce": 5,
+        "Diplomacy": 6
+    },
+    {
+        "name": "Личность 9",
+        "preferredVictoryType": "Domination",
+        "Military": 3,
+        "Aggressive": 5,
+        "War": 5,
+        "Commerce": 6,
+        "Diplomacy": 7
+    },
+    {
+        "name": "Личность 10",
+        "preferredVictoryType": "Domination",
+        "Military": 4,
+        "Aggressive": 6,
+        "War": 6,
+        "Commerce": 7,
+        "Diplomacy": 8
+    },
+    {
+        "name": "Личность 11",
+        "preferredVictoryType": "Domination",
+        "Military": 5,
+        "Aggressive": 7,
+        "War": 7,
+        "Commerce": 8,
+        "Diplomacy": 9
+    },
+    {
+        "name": "Личность 12",
+        "preferredVictoryType": "Domination",
+        "Military": 6,
+        "Aggressive": 8,
+        "War": 2,
+        "Commerce": 9,
+        "Diplomacy": 10
+    },
+    {
+        "name": "Личность 13",
+        "preferredVictoryType": "Domination",
+        "Military": 7,
+        "Aggressive": 9,
+        "War": 3,
+        "Commerce": 10,
+        "Diplomacy": 3
+    },
+    {
+        "name": "Личность 14",
+        "preferredVictoryType": "Domination",
+        "Military": 8,
+        "Aggressive": 10,
+        "War": 4,
+        "Commerce": 3,
+        "Diplomacy": 4
+    },
+    {
+        "name": "Личность 15",
+        "preferredVictoryType": "Domination",
+        "Military": 9,
+        "Aggressive": 3,
+        "War": 5,
+        "Commerce": 4,
+        "Diplomacy": 5
+    },
+    {
+        "name": "Личность 16",
+        "preferredVictoryType": "Domination",
+        "Military": 10,
+        "Aggressive": 4,
+        "War": 6,
+        "Commerce": 5,
+        "Diplomacy": 6
+    },
+    {
+        "name": "Личность 17",
+        "preferredVictoryType": "Domination",
+        "Military": 3,
+        "Aggressive": 5,
+        "War": 7,
+        "Commerce": 6,
+        "Diplomacy": 7
+    },
+    {
+        "name": "Личность 18",
+        "preferredVictoryType": "Domination",
+        "Military": 4,
+        "Aggressive": 6,
+        "War": 2,
+        "Commerce": 7,
+        "Diplomacy": 8
+    },
+    {
+        "name": "Личность 19",
+        "preferredVictoryType": "Domination",
+        "Military": 5,
+        "Aggressive": 7,
+        "War": 3,
+        "Commerce": 8,
+        "Diplomacy": 9
+    },
+    {
+        "name": "Личность 20",
+        "preferredVictoryType": "Domination",
+        "Military": 6,
+        "Aggressive": 8,
+        "War": 4,
+        "Commerce": 9,
+        "Diplomacy": 10
+    },
+    {
+        "name": "Личность 21",
+        "preferredVictoryType": "Domination",
+        "Military": 7,
+        "Aggressive": 9,
+        "War": 5,
+        "Commerce": 10,
+        "Diplomacy": 3
+    },
+    {
+        "name": "Личность 22",
+        "preferredVictoryType": "Domination",
+        "Military": 8,
+        "Aggressive": 10,
+        "War": 6,
+        "Commerce": 3,
+        "Diplomacy": 4
+    },
+    {
+        "name": "Личность 23",
+        "preferredVictoryType": "Domination",
+        "Military": 9,
+        "Aggressive": 3,
+        "War": 7,
+        "Commerce": 4,
+        "Diplomacy": 5
+    },
+    {
+        "name": "Личность 24",
+        "preferredVictoryType": "Domination",
+        "Military": 10,
+        "Aggressive": 4,
+        "War": 2,
+        "Commerce": 5,
+        "Diplomacy": 6
+    },
+    {
+        "name": "Личность 25",
+        "preferredVictoryType": "Domination",
+        "Military": 3,
+        "Aggressive": 5,
+        "War": 3,
+        "Commerce": 6,
+        "Diplomacy": 7
+    },
+    {
+        "name": "Gray",
+        "preferredVictoryType": "Domination",
+        "Military": 5,
+        "Aggressive": 5,
+        "War": 3,
+        "Commerce": 5,
+        "Diplomacy": 5
+    }
+]

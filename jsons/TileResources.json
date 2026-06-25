@@ -1,0 +1,267 @@
+[
+    {
+        "name": "Жёлтый куб",
+        "resourceType": "Strategic",
+        "uniques": [
+            "Stockpiled",
+            "Doesn't generate naturally",
+            "Excluded from map editor",
+            "Cannot be traded"
+        ],
+        "civilopediaText": [
+            {
+                "text": "Кубическая валюта (низкая ценность)."
+            }
+        ]
+    },
+    {
+        "name": "Синий куб",
+        "resourceType": "Strategic",
+        "uniques": [
+            "Stockpiled",
+            "Doesn't generate naturally",
+            "Excluded from map editor",
+            "Cannot be traded"
+        ],
+        "civilopediaText": [
+            {
+                "text": "Кубическая валюта (средняя ценность)."
+            }
+        ]
+    },
+    {
+        "name": "Красный куб",
+        "resourceType": "Strategic",
+        "uniques": [
+            "Stockpiled",
+            "Doesn't generate naturally",
+            "Excluded from map editor",
+            "Cannot be traded"
+        ],
+        "civilopediaText": [
+            {
+                "text": "Кубическая валюта (высокая ценность)."
+            }
+        ]
+    },
+    {
+        "name": "Руда Red",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Orange",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Yellow",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Lime",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Green",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Teal",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Cyan",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Blue",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Navy",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Indigo",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Purple",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Magenta",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Crimson",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Maroon",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Coral",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Salmon",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Gold",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Silver",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Bronze",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Gray",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда White",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    },
+    {
+        "name": "Руда Black",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Grassland"
+        ],
+        "production": 1,
+        "improvement": "Farm",
+        "revealedBy": "Древний Красный — Знание 1"
+    }
+]

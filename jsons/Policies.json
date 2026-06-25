@@ -1,0 +1,277 @@
+[
+    {
+        "name": "Ветка Цвета 1",
+        "era": "Древний Красный",
+        "uniques": [
+            "[+1 Culture] [in all cities]"
+        ],
+        "policies": [
+            {
+                "name": "Политика 1-1",
+                "row": 1,
+                "column": 1,
+                "uniques": [
+                    "[+1] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 1-2",
+                "row": 2,
+                "column": 2,
+                "uniques": [
+                    "[+2] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 1-3",
+                "row": 3,
+                "column": 3,
+                "uniques": [
+                    "[+3] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 1-4",
+                "row": 1,
+                "column": 4,
+                "uniques": [
+                    "[+4] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 1-5",
+                "row": 2,
+                "column": 1,
+                "uniques": [
+                    "[+5] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Ветка Цвета 1 Complete",
+                "uniques": [
+                    "[+1 Happiness] [in all cities]"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Ветка Цвета 2",
+        "era": "Древний Зелёный",
+        "uniques": [
+            "[+1 Culture] [in all cities]"
+        ],
+        "policies": [
+            {
+                "name": "Политика 2-1",
+                "row": 1,
+                "column": 1,
+                "uniques": [
+                    "[+1] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 2-2",
+                "row": 2,
+                "column": 2,
+                "uniques": [
+                    "[+2] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 2-3",
+                "row": 3,
+                "column": 3,
+                "uniques": [
+                    "[+3] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 2-4",
+                "row": 1,
+                "column": 4,
+                "uniques": [
+                    "[+4] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 2-5",
+                "row": 2,
+                "column": 1,
+                "uniques": [
+                    "[+5] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Ветка Цвета 2 Complete",
+                "uniques": [
+                    "[+1 Happiness] [in all cities]"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Ветка Цвета 3",
+        "era": "Древний Фиолетовый",
+        "uniques": [
+            "[+1 Culture] [in all cities]"
+        ],
+        "policies": [
+            {
+                "name": "Политика 3-1",
+                "row": 1,
+                "column": 1,
+                "uniques": [
+                    "[+1] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 3-2",
+                "row": 2,
+                "column": 2,
+                "uniques": [
+                    "[+2] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 3-3",
+                "row": 3,
+                "column": 3,
+                "uniques": [
+                    "[+3] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 3-4",
+                "row": 1,
+                "column": 4,
+                "uniques": [
+                    "[+4] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 3-5",
+                "row": 2,
+                "column": 1,
+                "uniques": [
+                    "[+5] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Ветка Цвета 3 Complete",
+                "uniques": [
+                    "[+1 Happiness] [in all cities]"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Ветка Цвета 4",
+        "era": "Средневековый Багровый",
+        "uniques": [
+            "[+1 Culture] [in all cities]"
+        ],
+        "policies": [
+            {
+                "name": "Политика 4-1",
+                "row": 1,
+                "column": 1,
+                "uniques": [
+                    "[+1] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 4-2",
+                "row": 2,
+                "column": 2,
+                "uniques": [
+                    "[+2] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 4-3",
+                "row": 3,
+                "column": 3,
+                "uniques": [
+                    "[+3] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 4-4",
+                "row": 1,
+                "column": 4,
+                "uniques": [
+                    "[+4] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 4-5",
+                "row": 2,
+                "column": 1,
+                "uniques": [
+                    "[+5] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Ветка Цвета 4 Complete",
+                "uniques": [
+                    "[+1 Happiness] [in all cities]"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Ветка Цвета 5",
+        "era": "Современный Золотой",
+        "uniques": [
+            "[+1 Culture] [in all cities]"
+        ],
+        "policies": [
+            {
+                "name": "Политика 5-1",
+                "row": 1,
+                "column": 1,
+                "uniques": [
+                    "[+1] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 5-2",
+                "row": 2,
+                "column": 2,
+                "uniques": [
+                    "[+2] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 5-3",
+                "row": 3,
+                "column": 3,
+                "uniques": [
+                    "[+3] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 5-4",
+                "row": 1,
+                "column": 4,
+                "uniques": [
+                    "[+4] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Политика 5-5",
+                "row": 2,
+                "column": 1,
+                "uniques": [
+                    "[+5] Culture [in all cities]"
+                ]
+            },
+            {
+                "name": "Ветка Цвета 5 Complete",
+                "uniques": [
+                    "[+1 Happiness] [in all cities]"
+                ]
+            }
+        ]
+    }
+]

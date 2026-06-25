@@ -1,0 +1,4130 @@
+[
+    {
+        "name": "Здание эры Древний Красный #1",
+        "cost": 30,
+        "maintenance": 0,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1 Happiness] [in this city]"
+        ]
+    },
+    {
+        "name": "Здание эры Древний Оранжевый #2",
+        "cost": 35,
+        "maintenance": 1,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Древний Жёлтый #3",
+        "cost": 40,
+        "maintenance": 2,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Древний Зелёный #4",
+        "cost": 45,
+        "maintenance": 0,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Древний Синий #5",
+        "cost": 50,
+        "maintenance": 1,
+        "requiredTech": "Древний Синий — Знание 5",
+        "faith": 1
+    },
+    {
+        "name": "Здание эры Древний Индиго #6",
+        "cost": 55,
+        "maintenance": 2,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 1
+    },
+    {
+        "name": "Здание эры Древний Фиолетовый #7",
+        "cost": 60,
+        "maintenance": 0,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Классический Алый #8",
+        "cost": 65,
+        "maintenance": 1,
+        "requiredTech": "Классический Алый — Знание 8",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Классический Лазурный #9",
+        "cost": 70,
+        "maintenance": 2,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Средневековый Багровый #10",
+        "cost": 75,
+        "maintenance": 0,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "faith": 1
+    },
+    {
+        "name": "Здание эры Ренессансный Бирюзовый #11",
+        "cost": 80,
+        "maintenance": 1,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 11",
+        "culture": 1,
+        "uniques": [
+            "[+1 Happiness] [in this city]"
+        ]
+    },
+    {
+        "name": "Здание эры Индустриальный Серый #12",
+        "cost": 85,
+        "maintenance": 2,
+        "requiredTech": "Индустриальный Серый — Знание 12",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Современный Золотой #13",
+        "cost": 90,
+        "maintenance": 0,
+        "requiredTech": "Современный Золотой — Знание 13",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Будущий Серебряный #14",
+        "cost": 95,
+        "maintenance": 1,
+        "requiredTech": "Будущий Серебряный — Знание 14",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Сингулярный Цвет #15",
+        "cost": 100,
+        "maintenance": 2,
+        "requiredTech": "Сингулярный Цвет — Знание 15",
+        "faith": 1
+    },
+    {
+        "name": "Здание эры Древний Красный #16",
+        "cost": 105,
+        "maintenance": 0,
+        "requiredTech": "Древний Красный — Знание 16",
+        "culture": 1
+    },
+    {
+        "name": "Здание эры Древний Оранжевый #17",
+        "cost": 110,
+        "maintenance": 1,
+        "requiredTech": "Древний Оранжевый — Знание 17",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Древний Жёлтый #18",
+        "cost": 115,
+        "maintenance": 2,
+        "requiredTech": "Древний Жёлтый — Знание 18",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Древний Зелёный #19",
+        "cost": 120,
+        "maintenance": 0,
+        "requiredTech": "Древний Зелёный — Знание 19",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Древний Синий #20",
+        "cost": 125,
+        "maintenance": 1,
+        "requiredTech": "Древний Синий — Знание 20",
+        "faith": 1
+    },
+    {
+        "name": "Здание эры Древний Индиго #21",
+        "cost": 130,
+        "maintenance": 2,
+        "requiredTech": "Древний Индиго — Знание 21",
+        "culture": 1,
+        "uniques": [
+            "[+1 Happiness] [in this city]"
+        ]
+    },
+    {
+        "name": "Здание эры Древний Фиолетовый #22",
+        "cost": 135,
+        "maintenance": 0,
+        "requiredTech": "Древний Фиолетовый — Знание 22",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Классический Алый #23",
+        "cost": 140,
+        "maintenance": 1,
+        "requiredTech": "Классический Алый — Знание 23",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Классический Лазурный #24",
+        "cost": 145,
+        "maintenance": 2,
+        "requiredTech": "Классический Лазурный — Знание 24",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Средневековый Багровый #25",
+        "cost": 150,
+        "maintenance": 0,
+        "requiredTech": "Средневековый Багровый — Знание 25",
+        "faith": 1
+    },
+    {
+        "name": "Здание эры Ренессансный Бирюзовый #26",
+        "cost": 155,
+        "maintenance": 1,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 26",
+        "culture": 1
+    },
+    {
+        "name": "Здание эры Индустриальный Серый #27",
+        "cost": 160,
+        "maintenance": 2,
+        "requiredTech": "Индустриальный Серый — Знание 27",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Современный Золотой #28",
+        "cost": 165,
+        "maintenance": 0,
+        "requiredTech": "Современный Золотой — Знание 28",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Будущий Серебряный #29",
+        "cost": 170,
+        "maintenance": 1,
+        "requiredTech": "Будущий Серебряный — Знание 29",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Сингулярный Цвет #30",
+        "cost": 175,
+        "maintenance": 2,
+        "requiredTech": "Сингулярный Цвет — Знание 30",
+        "faith": 1
+    },
+    {
+        "name": "Здание эры Древний Красный #31",
+        "cost": 180,
+        "maintenance": 0,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1 Happiness] [in this city]"
+        ]
+    },
+    {
+        "name": "Здание эры Древний Оранжевый #32",
+        "cost": 185,
+        "maintenance": 1,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Древний Жёлтый #33",
+        "cost": 190,
+        "maintenance": 2,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Древний Зелёный #34",
+        "cost": 195,
+        "maintenance": 0,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Древний Синий #35",
+        "cost": 200,
+        "maintenance": 1,
+        "requiredTech": "Древний Синий — Знание 5",
+        "faith": 1
+    },
+    {
+        "name": "Здание эры Древний Индиго #36",
+        "cost": 205,
+        "maintenance": 2,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 1
+    },
+    {
+        "name": "Здание эры Древний Фиолетовый #37",
+        "cost": 210,
+        "maintenance": 0,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Классический Алый #38",
+        "cost": 215,
+        "maintenance": 1,
+        "requiredTech": "Классический Алый — Знание 8",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Классический Лазурный #39",
+        "cost": 220,
+        "maintenance": 2,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Средневековый Багровый #40",
+        "cost": 225,
+        "maintenance": 0,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "faith": 1
+    },
+    {
+        "name": "Здание эры Ренессансный Бирюзовый #41",
+        "cost": 230,
+        "maintenance": 1,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 11",
+        "culture": 1,
+        "uniques": [
+            "[+1 Happiness] [in this city]"
+        ]
+    },
+    {
+        "name": "Здание эры Индустриальный Серый #42",
+        "cost": 235,
+        "maintenance": 2,
+        "requiredTech": "Индустриальный Серый — Знание 12",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Современный Золотой #43",
+        "cost": 240,
+        "maintenance": 0,
+        "requiredTech": "Современный Золотой — Знание 13",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Будущий Серебряный #44",
+        "cost": 245,
+        "maintenance": 1,
+        "requiredTech": "Будущий Серебряный — Знание 14",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Сингулярный Цвет #45",
+        "cost": 250,
+        "maintenance": 2,
+        "requiredTech": "Сингулярный Цвет — Знание 15",
+        "faith": 1
+    },
+    {
+        "name": "Здание эры Древний Красный #46",
+        "cost": 255,
+        "maintenance": 0,
+        "requiredTech": "Древний Красный — Знание 16",
+        "culture": 1
+    },
+    {
+        "name": "Здание эры Древний Оранжевый #47",
+        "cost": 260,
+        "maintenance": 1,
+        "requiredTech": "Древний Оранжевый — Знание 17",
+        "science": 1
+    },
+    {
+        "name": "Здание эры Древний Жёлтый #48",
+        "cost": 265,
+        "maintenance": 2,
+        "requiredTech": "Древний Жёлтый — Знание 18",
+        "production": 1
+    },
+    {
+        "name": "Здание эры Древний Зелёный #49",
+        "cost": 270,
+        "maintenance": 0,
+        "requiredTech": "Древний Зелёный — Знание 19",
+        "gold": 1
+    },
+    {
+        "name": "Здание эры Древний Синий #50",
+        "cost": 275,
+        "maintenance": 1,
+        "requiredTech": "Древний Синий — Знание 20",
+        "faith": 1
+    },
+    {
+        "name": "Кубический обменник",
+        "cost": 80,
+        "requiredTech": "Разделительное умение",
+        "culture": 2,
+        "isNationalWonder": true,
+        "quote": "1 красный куб = 30 синих = 70 жёлтых. Обмен вручную между ресурсами.",
+        "uniques": [
+            "Provides [1] [Красный куб]",
+            "Provides [2] [Синий куб]",
+            "Provides [3] [Жёлтый куб]"
+        ]
+    },
+    {
+        "name": "Red Monument 1",
+        "uniqueTo": "Красная Республика",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 2",
+        "uniqueTo": "Красная Республика",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 3",
+        "uniqueTo": "Красная Республика",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 4",
+        "uniqueTo": "Красная Республика",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 5",
+        "uniqueTo": "Красная Республика",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 6",
+        "uniqueTo": "Красная Республика",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 7",
+        "uniqueTo": "Красная Республика",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 8",
+        "uniqueTo": "Красная Республика",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 9",
+        "uniqueTo": "Красная Республика",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 10",
+        "uniqueTo": "Красная Республика",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 11",
+        "uniqueTo": "Красная Республика",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 12",
+        "uniqueTo": "Красная Республика",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 13",
+        "uniqueTo": "Красная Республика",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 14",
+        "uniqueTo": "Красная Республика",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Red Monument 15",
+        "uniqueTo": "Красная Республика",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 1",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 2",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 3",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 4",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 5",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 6",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 7",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 8",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 9",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 10",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 11",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 12",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 13",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 14",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Orange Monument 15",
+        "uniqueTo": "Оранжевая Федерация",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 1",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 2",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 3",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 4",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 5",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 6",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 7",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 8",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 9",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 10",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 11",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 12",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 13",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 14",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Yellow Monument 15",
+        "uniqueTo": "Жёлтое Королевство",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 1",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 2",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 3",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 4",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 5",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 6",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 7",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 8",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 9",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 10",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 11",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 12",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 13",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 14",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Lime Monument 15",
+        "uniqueTo": "Лаймовая Лига",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 1",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 2",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 3",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 4",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 5",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 6",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 7",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 8",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 9",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 10",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 11",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 12",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 13",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 14",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Green Monument 15",
+        "uniqueTo": "Зелёный Союз",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 1",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 2",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 3",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 4",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 5",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 6",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 7",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 8",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 9",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 10",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 11",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 12",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 13",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 14",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Teal Monument 15",
+        "uniqueTo": "Бирюзовый Орден",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 1",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 2",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 3",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 4",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 5",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 6",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 7",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 8",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 9",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 10",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 11",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 12",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 13",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 14",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Cyan Monument 15",
+        "uniqueTo": "Лазурная Империя",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 1",
+        "uniqueTo": "Синяя Держава",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 2",
+        "uniqueTo": "Синяя Держава",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 3",
+        "uniqueTo": "Синяя Держава",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 4",
+        "uniqueTo": "Синяя Держава",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 5",
+        "uniqueTo": "Синяя Держава",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 6",
+        "uniqueTo": "Синяя Держава",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 7",
+        "uniqueTo": "Синяя Держава",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 8",
+        "uniqueTo": "Синяя Держава",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 9",
+        "uniqueTo": "Синяя Держава",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 10",
+        "uniqueTo": "Синяя Держава",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 11",
+        "uniqueTo": "Синяя Держава",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 12",
+        "uniqueTo": "Синяя Держава",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 13",
+        "uniqueTo": "Синяя Держава",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 14",
+        "uniqueTo": "Синяя Держава",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Blue Monument 15",
+        "uniqueTo": "Синяя Держава",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 1",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 2",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 3",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 4",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 5",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 6",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 7",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 8",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 9",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 10",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 11",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 12",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 13",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 14",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Navy Monument 15",
+        "uniqueTo": "Тёмно-синий Клан",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 1",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 2",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 3",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 4",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 5",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 6",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 7",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 8",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 9",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 10",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 11",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 12",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 13",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 14",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Indigo Monument 15",
+        "uniqueTo": "Индиго Пакт",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 1",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 2",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 3",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 4",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 5",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 6",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 7",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 8",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 9",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 10",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 11",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 12",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 13",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 14",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Purple Monument 15",
+        "uniqueTo": "Пурпурный Дом",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 1",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 2",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 3",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 4",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 5",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 6",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 7",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 8",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 9",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 10",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 11",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 12",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 13",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 14",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Magenta Monument 15",
+        "uniqueTo": "Малиновый Круг",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 1",
+        "uniqueTo": "Багровый Щит",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 2",
+        "uniqueTo": "Багровый Щит",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 3",
+        "uniqueTo": "Багровый Щит",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 4",
+        "uniqueTo": "Багровый Щит",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 5",
+        "uniqueTo": "Багровый Щит",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 6",
+        "uniqueTo": "Багровый Щит",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 7",
+        "uniqueTo": "Багровый Щит",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 8",
+        "uniqueTo": "Багровый Щит",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 9",
+        "uniqueTo": "Багровый Щит",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 10",
+        "uniqueTo": "Багровый Щит",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 11",
+        "uniqueTo": "Багровый Щит",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 12",
+        "uniqueTo": "Багровый Щит",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 13",
+        "uniqueTo": "Багровый Щит",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 14",
+        "uniqueTo": "Багровый Щит",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Crimson Monument 15",
+        "uniqueTo": "Багровый Щит",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 1",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 2",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 3",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 4",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 5",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 6",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 7",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 8",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 9",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 10",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 11",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 12",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 13",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 14",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Maroon Monument 15",
+        "uniqueTo": "Бордовый Ансамбль",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 1",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 2",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 3",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 4",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 5",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 6",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 7",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 8",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 9",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 10",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 11",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 12",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 13",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 14",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Coral Monument 15",
+        "uniqueTo": "Коралловый Сад",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 1",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 2",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 3",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 4",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 5",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 6",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 7",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 8",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 9",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 10",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 11",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 12",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 13",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 14",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Salmon Monument 15",
+        "uniqueTo": "Лососёвый Приют",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 1",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 2",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 3",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 4",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 5",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 6",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 7",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 8",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 9",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 10",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 11",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 12",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 13",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 14",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gold Monument 15",
+        "uniqueTo": "Золотой Ковчег",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 1",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 2",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 3",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 4",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 5",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 6",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 7",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 8",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 9",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 10",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 11",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 12",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 13",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 14",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Silver Monument 15",
+        "uniqueTo": "Серебряный Совет",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 1",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 2",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 3",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 4",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 5",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 6",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 7",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 8",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 9",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 10",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 11",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 12",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 13",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 14",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Bronze Monument 15",
+        "uniqueTo": "Бронзовый Город",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 1",
+        "uniqueTo": "Серая Республика",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 2",
+        "uniqueTo": "Серая Республика",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 3",
+        "uniqueTo": "Серая Республика",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 4",
+        "uniqueTo": "Серая Республика",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 5",
+        "uniqueTo": "Серая Республика",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 6",
+        "uniqueTo": "Серая Республика",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 7",
+        "uniqueTo": "Серая Республика",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 8",
+        "uniqueTo": "Серая Республика",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 9",
+        "uniqueTo": "Серая Республика",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 10",
+        "uniqueTo": "Серая Республика",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 11",
+        "uniqueTo": "Серая Республика",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 12",
+        "uniqueTo": "Серая Республика",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 13",
+        "uniqueTo": "Серая Республика",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 14",
+        "uniqueTo": "Серая Республика",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Gray Monument 15",
+        "uniqueTo": "Серая Республика",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 1",
+        "uniqueTo": "Белый Антенат",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 2",
+        "uniqueTo": "Белый Антенат",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 3",
+        "uniqueTo": "Белый Антенат",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 4",
+        "uniqueTo": "Белый Антенат",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 5",
+        "uniqueTo": "Белый Антенат",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 6",
+        "uniqueTo": "Белый Антенат",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 7",
+        "uniqueTo": "Белый Антенат",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 8",
+        "uniqueTo": "Белый Антенат",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 9",
+        "uniqueTo": "Белый Антенат",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 10",
+        "uniqueTo": "Белый Антенат",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 11",
+        "uniqueTo": "Белый Антенат",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 12",
+        "uniqueTo": "Белый Антенат",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 13",
+        "uniqueTo": "Белый Антенат",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 14",
+        "uniqueTo": "Белый Антенат",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "White Monument 15",
+        "uniqueTo": "Белый Антенат",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 1",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 2",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 3",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 4",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 5",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 6",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 7",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 8",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 9",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 10",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 11",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 12",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 13",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 14",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Black Monument 15",
+        "uniqueTo": "Чёрный Пакт",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 1",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 2",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 3",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 4",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 5",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 6",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 7",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 8",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 9",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 10",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 11",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 12",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 13",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 14",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Ivory Monument 15",
+        "uniqueTo": "Слоновая Династия",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 1",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 2",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 3",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 4",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 5",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 6",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 7",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 8",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 9",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 10",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 11",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 12",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 13",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 14",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Azure Monument 15",
+        "uniqueTo": "Лазурный Шпиль",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 1",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 40,
+        "requiredTech": "Древний Красный — Знание 1",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 2",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 48,
+        "requiredTech": "Древний Оранжевый — Знание 2",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 3",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 56,
+        "requiredTech": "Древний Жёлтый — Знание 3",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 4",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 64,
+        "requiredTech": "Древний Зелёный — Знание 4",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 5",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 72,
+        "requiredTech": "Древний Синий — Знание 5",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 6",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 80,
+        "requiredTech": "Древний Индиго — Знание 6",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 7",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 88,
+        "requiredTech": "Древний Фиолетовый — Знание 7",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 8",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 96,
+        "requiredTech": "Классический Алый — Знание 8",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 9",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 104,
+        "requiredTech": "Классический Лазурный — Знание 9",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 10",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 112,
+        "requiredTech": "Средневековый Багровый — Знание 10",
+        "culture": 1,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 11",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 120,
+        "requiredTech": "Ренессансный Бирюзовый — Знание 1",
+        "culture": 2,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 12",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 128,
+        "requiredTech": "Индустриальный Серый — Знание 2",
+        "culture": 3,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 13",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 136,
+        "requiredTech": "Современный Золотой — Знание 3",
+        "culture": 1,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 14",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 144,
+        "requiredTech": "Будущий Серебряный — Знание 4",
+        "culture": 2,
+        "uniques": [
+            "[+2] Happiness [in this city]"
+        ]
+    },
+    {
+        "name": "Violet Monument 15",
+        "uniqueTo": "Фиолетовая Тень",
+        "cost": 152,
+        "requiredTech": "Сингулярный Цвет — Знание 5",
+        "culture": 3,
+        "uniques": [
+            "[+1] Happiness [in this city]"
+        ]
+    }
+]

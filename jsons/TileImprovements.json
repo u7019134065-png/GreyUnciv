@@ -1,0 +1,64 @@
+[
+    {
+        "name": "Farm",
+        "terrainsCanBeBuiltOn": [
+            "Grassland"
+        ],
+        "food": 1,
+        "turnsToBuild": 3
+    },
+    {
+        "name": "Road",
+        "terrainsCanBeBuiltOn": [
+            "Land"
+        ],
+        "turnsToBuild": 2,
+        "uniques": [
+            "Can be built outside your borders"
+        ]
+    },
+    {
+        "name": "City center",
+        "terrainsCanBeBuiltOn": [
+            "Land"
+        ],
+        "turnsToBuild": -1,
+        "uniques": [
+            "Ensures a minimum tile yield of [+2 Food, +1 Production]",
+            "Unpillagable",
+            "Irremovable",
+            "Unbuildable"
+        ]
+    },
+    {
+        "name": "Ancient ruins",
+        "terrainsCanBeBuiltOn": [
+            "Land"
+        ],
+        "uniques": [
+            "Unpillagable",
+            "Provides a random bonus when entered",
+            "Unbuildable"
+        ]
+    },
+    {
+        "name": "City ruins",
+        "terrainsCanBeBuiltOn": [
+            "Land"
+        ],
+        "uniques": [
+            "Unpillagable",
+            "Unbuildable"
+        ]
+    },
+    {
+        "name": "Barbarian encampment",
+        "terrainsCanBeBuiltOn": [
+            "Land"
+        ],
+        "uniques": [
+            "Unpillagable",
+            "Unbuildable"
+        ]
+    }
+]

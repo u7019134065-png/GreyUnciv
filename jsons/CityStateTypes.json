@@ -1,0 +1,352 @@
+[
+    {
+        "name": "Тёмный-Red",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Orange",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Yellow",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Green",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Cyan",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Blue",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Indigo",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Violet",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Magenta",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Crimson",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Teal",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Navy",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Coral",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Gold",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Silver",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Gray",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Black",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-White",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Azure",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Lime",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Maroon",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Bronze",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Salmon",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Светлый-Ivory",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Тёмный-Purple",
+        "friendBonusUniques": [
+            "Resting point for Influence with City-States is increased by [10]"
+        ],
+        "allyBonusUniques": [
+            "[+15]% Strength <vs [City-States]>"
+        ],
+        "color": [
+            128,
+            128,
+            128
+        ]
+    }
+]

@@ -1,0 +1,1303 @@
+[
+    {
+        "name": "Красная Республика",
+        "leaderName": "Crimson Leader",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Red",
+        "startIntroPart1": "Красная Республика — цвет Red.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Красная Республика.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            220,
+            20,
+            60
+        ],
+        "innerColor": [
+            255,
+            210,
+            210
+        ],
+        "uniqueName": "Дар Red",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Red",
+            "Тёмный-Red",
+            "Светлый-Red"
+        ]
+    },
+    {
+        "name": "Оранжевая Федерация",
+        "leaderName": "Amber Lord",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Orange",
+        "startIntroPart1": "Оранжевая Федерация — цвет Orange.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Оранжевая Федерация.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            255,
+            140,
+            0
+        ],
+        "innerColor": [
+            255,
+            230,
+            180
+        ],
+        "uniqueName": "Дар Orange",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Orange",
+            "Тёмный-Orange",
+            "Светлый-Orange"
+        ]
+    },
+    {
+        "name": "Жёлтое Королевство",
+        "leaderName": "Golden Sage",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Yellow",
+        "startIntroPart1": "Жёлтое Королевство — цвет Yellow.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Жёлтое Королевство.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            255,
+            215,
+            0
+        ],
+        "innerColor": [
+            255,
+            255,
+            200
+        ],
+        "uniqueName": "Дар Yellow",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Yellow",
+            "Тёмный-Yellow",
+            "Светлый-Yellow"
+        ]
+    },
+    {
+        "name": "Лаймовая Лига",
+        "leaderName": "Verdant Chief",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Lime",
+        "startIntroPart1": "Лаймовая Лига — цвет Lime.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Лаймовая Лига.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            50,
+            205,
+            50
+        ],
+        "innerColor": [
+            210,
+            255,
+            210
+        ],
+        "uniqueName": "Дар Lime",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Lime",
+            "Тёмный-Lime",
+            "Светлый-Lime"
+        ]
+    },
+    {
+        "name": "Зелёный Союз",
+        "leaderName": "Forest Warden",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Green",
+        "startIntroPart1": "Зелёный Союз — цвет Green.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Зелёный Союз.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            34,
+            139,
+            34
+        ],
+        "innerColor": [
+            200,
+            255,
+            200
+        ],
+        "uniqueName": "Дар Green",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Green",
+            "Тёмный-Green",
+            "Светлый-Green"
+        ]
+    },
+    {
+        "name": "Бирюзовый Орден",
+        "leaderName": "Tide Keeper",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Teal",
+        "startIntroPart1": "Бирюзовый Орден — цвет Teal.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Бирюзовый Орден.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            0,
+            128,
+            128
+        ],
+        "innerColor": [
+            180,
+            240,
+            240
+        ],
+        "uniqueName": "Дар Teal",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Teal",
+            "Тёмный-Teal",
+            "Светлый-Teal"
+        ]
+    },
+    {
+        "name": "Лазурная Империя",
+        "leaderName": "Sky Marshal",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Cyan",
+        "startIntroPart1": "Лазурная Империя — цвет Cyan.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Лазурная Империя.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            0,
+            206,
+            209
+        ],
+        "innerColor": [
+            200,
+            255,
+            255
+        ],
+        "uniqueName": "Дар Cyan",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Cyan",
+            "Тёмный-Cyan",
+            "Светлый-Cyan"
+        ]
+    },
+    {
+        "name": "Синяя Держава",
+        "leaderName": "Azure Admiral",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Blue",
+        "startIntroPart1": "Синяя Держава — цвет Blue.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Синяя Держава.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            30,
+            144,
+            255
+        ],
+        "innerColor": [
+            200,
+            220,
+            255
+        ],
+        "uniqueName": "Дар Blue",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Blue",
+            "Тёмный-Blue",
+            "Светлый-Blue"
+        ]
+    },
+    {
+        "name": "Тёмно-синий Клан",
+        "leaderName": "Deep Captain",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Navy",
+        "startIntroPart1": "Тёмно-синий Клан — цвет Navy.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Тёмно-синий Клан.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            0,
+            0,
+            128
+        ],
+        "innerColor": [
+            180,
+            180,
+            220
+        ],
+        "uniqueName": "Дар Navy",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Navy",
+            "Тёмный-Navy",
+            "Светлый-Navy"
+        ]
+    },
+    {
+        "name": "Индиго Пакт",
+        "leaderName": "Violet Seer",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Indigo",
+        "startIntroPart1": "Индиго Пакт — цвет Indigo.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Индиго Пакт.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            75,
+            0,
+            130
+        ],
+        "innerColor": [
+            210,
+            190,
+            255
+        ],
+        "uniqueName": "Дар Indigo",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Indigo",
+            "Тёмный-Indigo",
+            "Светлый-Indigo"
+        ]
+    },
+    {
+        "name": "Пурпурный Дом",
+        "leaderName": "Royal Magister",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Purple",
+        "startIntroPart1": "Пурпурный Дом — цвет Purple.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Пурпурный Дом.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            128,
+            0,
+            128
+        ],
+        "innerColor": [
+            230,
+            200,
+            255
+        ],
+        "uniqueName": "Дар Purple",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Purple",
+            "Тёмный-Purple",
+            "Светлый-Purple"
+        ]
+    },
+    {
+        "name": "Малиновый Круг",
+        "leaderName": "Rose Praetor",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Magenta",
+        "startIntroPart1": "Малиновый Круг — цвет Magenta.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Малиновый Круг.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            255,
+            0,
+            255
+        ],
+        "innerColor": [
+            255,
+            210,
+            255
+        ],
+        "uniqueName": "Дар Magenta",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Magenta",
+            "Тёмный-Magenta",
+            "Светлый-Magenta"
+        ]
+    },
+    {
+        "name": "Багровый Щит",
+        "leaderName": "Scarlet Knight",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Crimson",
+        "startIntroPart1": "Багровый Щит — цвет Crimson.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Багровый Щит.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            220,
+            20,
+            60
+        ],
+        "innerColor": [
+            255,
+            180,
+            180
+        ],
+        "uniqueName": "Дар Crimson",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Crimson",
+            "Тёмный-Crimson",
+            "Светлый-Crimson"
+        ]
+    },
+    {
+        "name": "Бордовый Ансамбль",
+        "leaderName": "Wine Duke",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Maroon",
+        "startIntroPart1": "Бордовый Ансамбль — цвет Maroon.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Бордовый Ансамбль.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            128,
+            0,
+            0
+        ],
+        "innerColor": [
+            220,
+            160,
+            160
+        ],
+        "uniqueName": "Дар Maroon",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Maroon",
+            "Тёмный-Maroon",
+            "Светлый-Maroon"
+        ]
+    },
+    {
+        "name": "Коралловый Сад",
+        "leaderName": "Reef Baron",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Coral",
+        "startIntroPart1": "Коралловый Сад — цвет Coral.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Коралловый Сад.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            255,
+            127,
+            80
+        ],
+        "innerColor": [
+            255,
+            220,
+            200
+        ],
+        "uniqueName": "Дар Coral",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Coral",
+            "Тёмный-Coral",
+            "Светлый-Coral"
+        ]
+    },
+    {
+        "name": "Лососёвый Приют",
+        "leaderName": "Pink Herald",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Salmon",
+        "startIntroPart1": "Лососёвый Приют — цвет Salmon.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Лососёвый Приют.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            250,
+            128,
+            114
+        ],
+        "innerColor": [
+            255,
+            220,
+            210
+        ],
+        "uniqueName": "Дар Salmon",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Salmon",
+            "Тёмный-Salmon",
+            "Светлый-Salmon"
+        ]
+    },
+    {
+        "name": "Золотой Ковчег",
+        "leaderName": "Gilded Emperor",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Gold",
+        "startIntroPart1": "Золотой Ковчег — цвет Gold.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Золотой Ковчег.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            255,
+            215,
+            0
+        ],
+        "innerColor": [
+            255,
+            245,
+            200
+        ],
+        "uniqueName": "Дар Gold",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Gold",
+            "Тёмный-Gold",
+            "Светлый-Gold"
+        ]
+    },
+    {
+        "name": "Серебряный Совет",
+        "leaderName": "Argent Regent",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Silver",
+        "startIntroPart1": "Серебряный Совет — цвет Silver.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Серебряный Совет.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            192,
+            192,
+            192
+        ],
+        "innerColor": [
+            240,
+            240,
+            255
+        ],
+        "uniqueName": "Дар Silver",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Silver",
+            "Тёмный-Silver",
+            "Светлый-Silver"
+        ]
+    },
+    {
+        "name": "Бронзовый Город",
+        "leaderName": "Copper Smith",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Bronze",
+        "startIntroPart1": "Бронзовый Город — цвет Bronze.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Бронзовый Город.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            205,
+            127,
+            50
+        ],
+        "innerColor": [
+            255,
+            220,
+            180
+        ],
+        "uniqueName": "Дар Bronze",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Bronze",
+            "Тёмный-Bronze",
+            "Светлый-Bronze"
+        ]
+    },
+    {
+        "name": "Серая Республика",
+        "leaderName": "Ash Gray",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Gray",
+        "startIntroPart1": "Серая Республика — цвет Gray.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Серая Республика.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            128,
+            128,
+            128
+        ],
+        "innerColor": [
+            220,
+            220,
+            220
+        ],
+        "uniqueName": "Дар Gray",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Gray",
+            "Тёмный-Gray",
+            "Светлый-Gray"
+        ]
+    },
+    {
+        "name": "Белый Антенат",
+        "leaderName": "Pale Archon",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия White",
+        "startIntroPart1": "Белый Антенат — цвет White.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Белый Антенат.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            245,
+            245,
+            245
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "uniqueName": "Дар White",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-White",
+            "Тёмный-White",
+            "Светлый-White"
+        ]
+    },
+    {
+        "name": "Чёрный Пакт",
+        "leaderName": "Obsidian Lord",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Black",
+        "startIntroPart1": "Чёрный Пакт — цвет Black.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Чёрный Пакт.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            20,
+            20,
+            20
+        ],
+        "innerColor": [
+            120,
+            120,
+            120
+        ],
+        "uniqueName": "Дар Black",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Black",
+            "Тёмный-Black",
+            "Светлый-Black"
+        ]
+    },
+    {
+        "name": "Слоновая Династия",
+        "leaderName": "Cream Scribe",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Ivory",
+        "startIntroPart1": "Слоновая Династия — цвет Ivory.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Слоновая Династия.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            255,
+            255,
+            240
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "uniqueName": "Дар Ivory",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Ivory",
+            "Тёмный-Ivory",
+            "Светлый-Ivory"
+        ]
+    },
+    {
+        "name": "Лазурный Шпиль",
+        "leaderName": "Cerulean Pilot",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Azure",
+        "startIntroPart1": "Лазурный Шпиль — цвет Azure.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Лазурный Шпиль.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            0,
+            127,
+            255
+        ],
+        "innerColor": [
+            200,
+            230,
+            255
+        ],
+        "uniqueName": "Дар Azure",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Azure",
+            "Тёмный-Azure",
+            "Светлый-Azure"
+        ]
+    },
+    {
+        "name": "Фиолетовая Тень",
+        "leaderName": "Ultraviolet Sage",
+        "personality": "Gray",
+        "preferredVictoryType": "Domination",
+        "favoredReligion": "Религия Violet",
+        "startIntroPart1": "Фиолетовая Тень — цвет Violet.",
+        "startIntroPart2": "Сила через оттенок.",
+        "declaringWar": "Наш цвет не прощает слабости.",
+        "attacked": "Мы ответим оттенком стали.",
+        "defeated": "Цвет угас, но не забыт.",
+        "introduction": "Добро пожаловать в Фиолетовая Тень.",
+        "tradeRequest": "Предложение в наших цветах.",
+        "outerColor": [
+            148,
+            0,
+            211
+        ],
+        "innerColor": [
+            230,
+            200,
+            255
+        ],
+        "uniqueName": "Дар Violet",
+        "uniqueText": "[+1 Production] [in all cities]",
+        "uniques": [
+            "[+1 Production] [in all cities]"
+        ],
+        "cities": [
+            "Город-Violet",
+            "Тёмный-Violet",
+            "Светлый-Violet"
+        ]
+    },
+    {
+        "name": "Тёмный-Red",
+        "cityStateType": "Тёмный-Red",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Red-град"
+        ]
+    },
+    {
+        "name": "Светлый-Orange",
+        "cityStateType": "Светлый-Orange",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Orange-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Yellow",
+        "cityStateType": "Тёмный-Yellow",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Yellow-град"
+        ]
+    },
+    {
+        "name": "Светлый-Green",
+        "cityStateType": "Светлый-Green",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Green-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Cyan",
+        "cityStateType": "Тёмный-Cyan",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Cyan-град"
+        ]
+    },
+    {
+        "name": "Светлый-Blue",
+        "cityStateType": "Светлый-Blue",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Blue-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Indigo",
+        "cityStateType": "Тёмный-Indigo",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Indigo-град"
+        ]
+    },
+    {
+        "name": "Светлый-Violet",
+        "cityStateType": "Светлый-Violet",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Violet-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Magenta",
+        "cityStateType": "Тёмный-Magenta",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Magenta-град"
+        ]
+    },
+    {
+        "name": "Светлый-Crimson",
+        "cityStateType": "Светлый-Crimson",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Crimson-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Teal",
+        "cityStateType": "Тёмный-Teal",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Teal-град"
+        ]
+    },
+    {
+        "name": "Светлый-Navy",
+        "cityStateType": "Светлый-Navy",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Navy-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Coral",
+        "cityStateType": "Тёмный-Coral",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Coral-град"
+        ]
+    },
+    {
+        "name": "Светлый-Gold",
+        "cityStateType": "Светлый-Gold",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Gold-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Silver",
+        "cityStateType": "Тёмный-Silver",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Silver-град"
+        ]
+    },
+    {
+        "name": "Светлый-Gray",
+        "cityStateType": "Светлый-Gray",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Gray-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Black",
+        "cityStateType": "Тёмный-Black",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Black-град"
+        ]
+    },
+    {
+        "name": "Светлый-White",
+        "cityStateType": "Светлый-White",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-White-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Azure",
+        "cityStateType": "Тёмный-Azure",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Azure-град"
+        ]
+    },
+    {
+        "name": "Светлый-Lime",
+        "cityStateType": "Светлый-Lime",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Lime-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Maroon",
+        "cityStateType": "Тёмный-Maroon",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Maroon-град"
+        ]
+    },
+    {
+        "name": "Светлый-Bronze",
+        "cityStateType": "Светлый-Bronze",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Bronze-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Salmon",
+        "cityStateType": "Тёмный-Salmon",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Salmon-град"
+        ]
+    },
+    {
+        "name": "Светлый-Ivory",
+        "cityStateType": "Светлый-Ivory",
+        "outerColor": [
+            200,
+            200,
+            200
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ],
+        "cities": [
+            "Светлый-Ivory-град"
+        ]
+    },
+    {
+        "name": "Тёмный-Purple",
+        "cityStateType": "Тёмный-Purple",
+        "outerColor": [
+            80,
+            80,
+            80
+        ],
+        "innerColor": [
+            40,
+            40,
+            40
+        ],
+        "cities": [
+            "Тёмный-Purple-град"
+        ]
+    },
+    {
+        "name": "Barbarians",
+        "outerColor": [
+            120,
+            0,
+            0
+        ],
+        "innerColor": [
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "name": "Spectator",
+        "outerColor": [
+            128,
+            128,
+            128
+        ],
+        "innerColor": [
+            255,
+            255,
+            255
+        ]
+    }
+]

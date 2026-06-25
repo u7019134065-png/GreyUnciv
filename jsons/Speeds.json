@@ -1,0 +1,66 @@
+[
+    {
+        "name": "Очень быстрая",
+        "modifier": 0.5,
+        "turns": [
+            {
+                "yearsPerTurn": 30,
+                "untilTurn": 500
+            }
+        ]
+    },
+    {
+        "name": "Быстрая",
+        "modifier": 0.75,
+        "turns": [
+            {
+                "yearsPerTurn": 40,
+                "untilTurn": 500
+            }
+        ]
+    },
+    {
+        "name": "Обычная",
+        "modifier": 1.0,
+        "turns": [
+            {
+                "yearsPerTurn": 60,
+                "untilTurn": 80
+            },
+            {
+                "yearsPerTurn": 40,
+                "untilTurn": 500
+            }
+        ]
+    },
+    {
+        "name": "Медленная",
+        "modifier": 1.5,
+        "turns": [
+            {
+                "yearsPerTurn": 80,
+                "untilTurn": 500
+            }
+        ]
+    },
+    {
+        "name": "Очень медленная",
+        "modifier": 2.0,
+        "turns": [
+            {
+                "yearsPerTurn": 100,
+                "untilTurn": 500
+            }
+        ]
+    },
+    {
+        "name": "Марафон",
+        "modifier": 3.0,
+        "turns": [
+            {
+                "yearsPerTurn": 150,
+                "untilTurn": 500
+            }
+        ]
+    }
+]

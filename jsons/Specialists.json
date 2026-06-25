@@ -1,0 +1,277 @@
+[
+    {
+        "name": "Специалист 1",
+        "science": 0,
+        "culture": 1,
+        "production": 2,
+        "color": [
+            100,
+            100,
+            100
+        ]
+    },
+    {
+        "name": "Специалист 2",
+        "science": 1,
+        "culture": 2,
+        "production": 0,
+        "color": [
+            105,
+            103,
+            102
+        ]
+    },
+    {
+        "name": "Специалист 3",
+        "science": 2,
+        "culture": 0,
+        "production": 1,
+        "color": [
+            110,
+            106,
+            104
+        ]
+    },
+    {
+        "name": "Специалист 4",
+        "science": 0,
+        "culture": 1,
+        "production": 2,
+        "color": [
+            115,
+            109,
+            106
+        ]
+    },
+    {
+        "name": "Специалист 5",
+        "science": 1,
+        "culture": 2,
+        "production": 0,
+        "color": [
+            120,
+            112,
+            108
+        ]
+    },
+    {
+        "name": "Специалист 6",
+        "science": 2,
+        "culture": 0,
+        "production": 1,
+        "color": [
+            125,
+            115,
+            110
+        ]
+    },
+    {
+        "name": "Специалист 7",
+        "science": 0,
+        "culture": 1,
+        "production": 2,
+        "color": [
+            130,
+            118,
+            112
+        ]
+    },
+    {
+        "name": "Специалист 8",
+        "science": 1,
+        "culture": 2,
+        "production": 0,
+        "color": [
+            135,
+            121,
+            114
+        ]
+    },
+    {
+        "name": "Специалист 9",
+        "science": 2,
+        "culture": 0,
+        "production": 1,
+        "color": [
+            140,
+            124,
+            116
+        ]
+    },
+    {
+        "name": "Специалист 10",
+        "science": 0,
+        "culture": 1,
+        "production": 2,
+        "color": [
+            145,
+            127,
+            118
+        ]
+    },
+    {
+        "name": "Специалист 11",
+        "science": 1,
+        "culture": 2,
+        "production": 0,
+        "color": [
+            150,
+            130,
+            120
+        ]
+    },
+    {
+        "name": "Специалист 12",
+        "science": 2,
+        "culture": 0,
+        "production": 1,
+        "color": [
+            155,
+            133,
+            122
+        ]
+    },
+    {
+        "name": "Специалист 13",
+        "science": 0,
+        "culture": 1,
+        "production": 2,
+        "color": [
+            160,
+            136,
+            124
+        ]
+    },
+    {
+        "name": "Специалист 14",
+        "science": 1,
+        "culture": 2,
+        "production": 0,
+        "color": [
+            165,
+            139,
+            126
+        ]
+    },
+    {
+        "name": "Специалист 15",
+        "science": 2,
+        "culture": 0,
+        "production": 1,
+        "color": [
+            170,
+            142,
+            128
+        ]
+    },
+    {
+        "name": "Специалист 16",
+        "science": 0,
+        "culture": 1,
+        "production": 2,
+        "color": [
+            175,
+            145,
+            130
+        ]
+    },
+    {
+        "name": "Специалист 17",
+        "science": 1,
+        "culture": 2,
+        "production": 0,
+        "color": [
+            180,
+            148,
+            132
+        ]
+    },
+    {
+        "name": "Специалист 18",
+        "science": 2,
+        "culture": 0,
+        "production": 1,
+        "color": [
+            185,
+            151,
+            134
+        ]
+    },
+    {
+        "name": "Специалист 19",
+        "science": 0,
+        "culture": 1,
+        "production": 2,
+        "color": [
+            190,
+            154,
+            136
+        ]
+    },
+    {
+        "name": "Специалист 20",
+        "science": 1,
+        "culture": 2,
+        "production": 0,
+        "color": [
+            195,
+            157,
+            138
+        ]
+    },
+    {
+        "name": "Специалист 21",
+        "science": 2,
+        "culture": 0,
+        "production": 1,
+        "color": [
+            200,
+            160,
+            140
+        ]
+    },
+    {
+        "name": "Специалист 22",
+        "science": 0,
+        "culture": 1,
+        "production": 2,
+        "color": [
+            205,
+            163,
+            142
+        ]
+    },
+    {
+        "name": "Специалист 23",
+        "science": 1,
+        "culture": 2,
+        "production": 0,
+        "color": [
+            210,
+            166,
+            144
+        ]
+    },
+    {
+        "name": "Специалист 24",
+        "science": 2,
+        "culture": 0,
+        "production": 1,
+        "color": [
+            215,
+            169,
+            146
+        ]
+    },
+    {
+        "name": "Специалист 25",
+        "science": 0,
+        "culture": 1,
+        "production": 2,
+        "color": [
+            220,
+            172,
+            148
+        ]
+    }
+]

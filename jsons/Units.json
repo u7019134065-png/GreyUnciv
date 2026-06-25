@@ -1,0 +1,6204 @@
+[
+    {
+        "name": "Поселенец",
+        "unitType": "Civilian",
+        "movement": 2,
+        "cost": 20,
+        "uniques": [
+            "Founds a new city <by consuming this unit>",
+            "Requires at least [2] population"
+        ]
+    },
+    {
+        "name": "Рабочий",
+        "unitType": "Civilian",
+        "movement": 2,
+        "cost": 15,
+        "uniques": [
+            "Can build [Farm] improvements on tiles",
+            "Can build [Road] improvements on tiles"
+        ]
+    },
+    {
+        "name": "Воин",
+        "unitType": "Melee",
+        "movement": 2,
+        "strength": 8,
+        "cost": 20
+    },
+    {
+        "name": "Red Unit 1",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Red Unit 2",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Red Unit 3",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Red Unit 4",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Red Unit 5",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Red Unit 6",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Red Unit 7",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Red Unit 8",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Red Unit 9",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Red Unit 10",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Red Unit 11",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Red Unit 12",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Red Unit 13",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Red Unit 14",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Red Unit 15",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Red Unit 16",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Red Unit 17",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Red Unit 18",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Red Unit 19",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Red Unit 20",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Red Unit 21",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Red Unit 22",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Red Unit 23",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Red Unit 24",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Red Unit 25",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Red Unit 26",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Red Unit 27",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Red Unit 28",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Red Unit 29",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Red Unit 30",
+        "uniqueTo": "Красная Республика",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Orange Unit 1",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Orange Unit 2",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Orange Unit 3",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Orange Unit 4",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Orange Unit 5",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Orange Unit 6",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Orange Unit 7",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Orange Unit 8",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Orange Unit 9",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Orange Unit 10",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Orange Unit 11",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Orange Unit 12",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Orange Unit 13",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Orange Unit 14",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Orange Unit 15",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Orange Unit 16",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Orange Unit 17",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Orange Unit 18",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Orange Unit 19",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Orange Unit 20",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Orange Unit 21",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Orange Unit 22",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Orange Unit 23",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Orange Unit 24",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Orange Unit 25",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Orange Unit 26",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Orange Unit 27",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Orange Unit 28",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Orange Unit 29",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Orange Unit 30",
+        "uniqueTo": "Оранжевая Федерация",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Yellow Unit 1",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Yellow Unit 2",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Yellow Unit 3",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Yellow Unit 4",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Yellow Unit 5",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Yellow Unit 6",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Yellow Unit 7",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Yellow Unit 8",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Yellow Unit 9",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Yellow Unit 10",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Yellow Unit 11",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Yellow Unit 12",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Yellow Unit 13",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Yellow Unit 14",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Yellow Unit 15",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Yellow Unit 16",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Yellow Unit 17",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Yellow Unit 18",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Yellow Unit 19",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Yellow Unit 20",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Yellow Unit 21",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Yellow Unit 22",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Yellow Unit 23",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Yellow Unit 24",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Yellow Unit 25",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Yellow Unit 26",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Yellow Unit 27",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Yellow Unit 28",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Yellow Unit 29",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Yellow Unit 30",
+        "uniqueTo": "Жёлтое Королевство",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Lime Unit 1",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Lime Unit 2",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Lime Unit 3",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Lime Unit 4",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Lime Unit 5",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Lime Unit 6",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Lime Unit 7",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Lime Unit 8",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Lime Unit 9",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Lime Unit 10",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Lime Unit 11",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Lime Unit 12",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Lime Unit 13",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Lime Unit 14",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Lime Unit 15",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Lime Unit 16",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Lime Unit 17",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Lime Unit 18",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Lime Unit 19",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Lime Unit 20",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Lime Unit 21",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Lime Unit 22",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Lime Unit 23",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Lime Unit 24",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Lime Unit 25",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Lime Unit 26",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Lime Unit 27",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Lime Unit 28",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Lime Unit 29",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Lime Unit 30",
+        "uniqueTo": "Лаймовая Лига",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Green Unit 1",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Green Unit 2",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Green Unit 3",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Green Unit 4",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Green Unit 5",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Green Unit 6",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Green Unit 7",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Green Unit 8",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Green Unit 9",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Green Unit 10",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Green Unit 11",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Green Unit 12",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Green Unit 13",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Green Unit 14",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Green Unit 15",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Green Unit 16",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Green Unit 17",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Green Unit 18",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Green Unit 19",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Green Unit 20",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Green Unit 21",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Green Unit 22",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Green Unit 23",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Green Unit 24",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Green Unit 25",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Green Unit 26",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Green Unit 27",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Green Unit 28",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Green Unit 29",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Green Unit 30",
+        "uniqueTo": "Зелёный Союз",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Teal Unit 1",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Teal Unit 2",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Teal Unit 3",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Teal Unit 4",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Teal Unit 5",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Teal Unit 6",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Teal Unit 7",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Teal Unit 8",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Teal Unit 9",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Teal Unit 10",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Teal Unit 11",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Teal Unit 12",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Teal Unit 13",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Teal Unit 14",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Teal Unit 15",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Teal Unit 16",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Teal Unit 17",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Teal Unit 18",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Teal Unit 19",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Teal Unit 20",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Teal Unit 21",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Teal Unit 22",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Teal Unit 23",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Teal Unit 24",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Teal Unit 25",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Teal Unit 26",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Teal Unit 27",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Teal Unit 28",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Teal Unit 29",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Teal Unit 30",
+        "uniqueTo": "Бирюзовый Орден",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Cyan Unit 1",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Cyan Unit 2",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Cyan Unit 3",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Cyan Unit 4",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Cyan Unit 5",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Cyan Unit 6",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Cyan Unit 7",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Cyan Unit 8",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Cyan Unit 9",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Cyan Unit 10",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Cyan Unit 11",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Cyan Unit 12",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Cyan Unit 13",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Cyan Unit 14",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Cyan Unit 15",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Cyan Unit 16",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Cyan Unit 17",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Cyan Unit 18",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Cyan Unit 19",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Cyan Unit 20",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Cyan Unit 21",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Cyan Unit 22",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Cyan Unit 23",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Cyan Unit 24",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Cyan Unit 25",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Cyan Unit 26",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Cyan Unit 27",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Cyan Unit 28",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Cyan Unit 29",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Cyan Unit 30",
+        "uniqueTo": "Лазурная Империя",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Blue Unit 1",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Blue Unit 2",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Blue Unit 3",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Blue Unit 4",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Blue Unit 5",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Blue Unit 6",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Blue Unit 7",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Blue Unit 8",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Blue Unit 9",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Blue Unit 10",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Blue Unit 11",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Blue Unit 12",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Blue Unit 13",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Blue Unit 14",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Blue Unit 15",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Blue Unit 16",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Blue Unit 17",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Blue Unit 18",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Blue Unit 19",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Blue Unit 20",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Blue Unit 21",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Blue Unit 22",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Blue Unit 23",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Blue Unit 24",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Blue Unit 25",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Blue Unit 26",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Blue Unit 27",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Blue Unit 28",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Blue Unit 29",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Blue Unit 30",
+        "uniqueTo": "Синяя Держава",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Navy Unit 1",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Navy Unit 2",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Navy Unit 3",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Navy Unit 4",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Navy Unit 5",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Navy Unit 6",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Navy Unit 7",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Navy Unit 8",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Navy Unit 9",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Navy Unit 10",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Navy Unit 11",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Navy Unit 12",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Navy Unit 13",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Navy Unit 14",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Navy Unit 15",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Navy Unit 16",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Navy Unit 17",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Navy Unit 18",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Navy Unit 19",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Navy Unit 20",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Navy Unit 21",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Navy Unit 22",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Navy Unit 23",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Navy Unit 24",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Navy Unit 25",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Navy Unit 26",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Navy Unit 27",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Navy Unit 28",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Navy Unit 29",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Navy Unit 30",
+        "uniqueTo": "Тёмно-синий Клан",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Indigo Unit 1",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Indigo Unit 2",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Indigo Unit 3",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Indigo Unit 4",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Indigo Unit 5",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Indigo Unit 6",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Indigo Unit 7",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Indigo Unit 8",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Indigo Unit 9",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Indigo Unit 10",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Indigo Unit 11",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Indigo Unit 12",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Indigo Unit 13",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Indigo Unit 14",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Indigo Unit 15",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Indigo Unit 16",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Indigo Unit 17",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Indigo Unit 18",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Indigo Unit 19",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Indigo Unit 20",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Indigo Unit 21",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Indigo Unit 22",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Indigo Unit 23",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Indigo Unit 24",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Indigo Unit 25",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Indigo Unit 26",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Indigo Unit 27",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Indigo Unit 28",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Indigo Unit 29",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Indigo Unit 30",
+        "uniqueTo": "Индиго Пакт",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Purple Unit 1",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Purple Unit 2",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Purple Unit 3",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Purple Unit 4",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Purple Unit 5",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Purple Unit 6",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Purple Unit 7",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Purple Unit 8",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Purple Unit 9",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Purple Unit 10",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Purple Unit 11",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Purple Unit 12",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Purple Unit 13",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Purple Unit 14",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Purple Unit 15",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Purple Unit 16",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Purple Unit 17",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Purple Unit 18",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Purple Unit 19",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Purple Unit 20",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Purple Unit 21",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Purple Unit 22",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Purple Unit 23",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Purple Unit 24",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Purple Unit 25",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Purple Unit 26",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Purple Unit 27",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Purple Unit 28",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Purple Unit 29",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Purple Unit 30",
+        "uniqueTo": "Пурпурный Дом",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Magenta Unit 1",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Magenta Unit 2",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Magenta Unit 3",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Magenta Unit 4",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Magenta Unit 5",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Magenta Unit 6",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Magenta Unit 7",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Magenta Unit 8",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Magenta Unit 9",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Magenta Unit 10",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Magenta Unit 11",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Magenta Unit 12",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Magenta Unit 13",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Magenta Unit 14",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Magenta Unit 15",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Magenta Unit 16",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Magenta Unit 17",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Magenta Unit 18",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Magenta Unit 19",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Magenta Unit 20",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Magenta Unit 21",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Magenta Unit 22",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Magenta Unit 23",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Magenta Unit 24",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Magenta Unit 25",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Magenta Unit 26",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Magenta Unit 27",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Magenta Unit 28",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Magenta Unit 29",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Magenta Unit 30",
+        "uniqueTo": "Малиновый Круг",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Crimson Unit 1",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Crimson Unit 2",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Crimson Unit 3",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Crimson Unit 4",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Crimson Unit 5",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Crimson Unit 6",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Crimson Unit 7",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Crimson Unit 8",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Crimson Unit 9",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Crimson Unit 10",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Crimson Unit 11",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Crimson Unit 12",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Crimson Unit 13",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Crimson Unit 14",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Crimson Unit 15",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Crimson Unit 16",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Crimson Unit 17",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Crimson Unit 18",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Crimson Unit 19",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Crimson Unit 20",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Crimson Unit 21",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Crimson Unit 22",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Crimson Unit 23",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Crimson Unit 24",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Crimson Unit 25",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Crimson Unit 26",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Crimson Unit 27",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Crimson Unit 28",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Crimson Unit 29",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Crimson Unit 30",
+        "uniqueTo": "Багровый Щит",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Maroon Unit 1",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Maroon Unit 2",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Maroon Unit 3",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Maroon Unit 4",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Maroon Unit 5",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Maroon Unit 6",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Maroon Unit 7",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Maroon Unit 8",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Maroon Unit 9",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Maroon Unit 10",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Maroon Unit 11",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Maroon Unit 12",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Maroon Unit 13",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Maroon Unit 14",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Maroon Unit 15",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Maroon Unit 16",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Maroon Unit 17",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Maroon Unit 18",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Maroon Unit 19",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Maroon Unit 20",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Maroon Unit 21",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Maroon Unit 22",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Maroon Unit 23",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Maroon Unit 24",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Maroon Unit 25",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Maroon Unit 26",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Maroon Unit 27",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Maroon Unit 28",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Maroon Unit 29",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Maroon Unit 30",
+        "uniqueTo": "Бордовый Ансамбль",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Coral Unit 1",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Coral Unit 2",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Coral Unit 3",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Coral Unit 4",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Coral Unit 5",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Coral Unit 6",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Coral Unit 7",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Coral Unit 8",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Coral Unit 9",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Coral Unit 10",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Coral Unit 11",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Coral Unit 12",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Coral Unit 13",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Coral Unit 14",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Coral Unit 15",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Coral Unit 16",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Coral Unit 17",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Coral Unit 18",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Coral Unit 19",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Coral Unit 20",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Coral Unit 21",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Coral Unit 22",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Coral Unit 23",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Coral Unit 24",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Coral Unit 25",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Coral Unit 26",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Coral Unit 27",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Coral Unit 28",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Coral Unit 29",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Coral Unit 30",
+        "uniqueTo": "Коралловый Сад",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Salmon Unit 1",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Salmon Unit 2",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Salmon Unit 3",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Salmon Unit 4",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Salmon Unit 5",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Salmon Unit 6",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Salmon Unit 7",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Salmon Unit 8",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Salmon Unit 9",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Salmon Unit 10",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Salmon Unit 11",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Salmon Unit 12",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Salmon Unit 13",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Salmon Unit 14",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Salmon Unit 15",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Salmon Unit 16",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Salmon Unit 17",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Salmon Unit 18",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Salmon Unit 19",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Salmon Unit 20",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Salmon Unit 21",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Salmon Unit 22",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Salmon Unit 23",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Salmon Unit 24",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Salmon Unit 25",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Salmon Unit 26",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Salmon Unit 27",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Salmon Unit 28",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Salmon Unit 29",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Salmon Unit 30",
+        "uniqueTo": "Лососёвый Приют",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Gold Unit 1",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Gold Unit 2",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Gold Unit 3",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Gold Unit 4",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Gold Unit 5",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Gold Unit 6",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Gold Unit 7",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Gold Unit 8",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Gold Unit 9",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Gold Unit 10",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Gold Unit 11",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Gold Unit 12",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Gold Unit 13",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Gold Unit 14",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Gold Unit 15",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Gold Unit 16",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Gold Unit 17",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Gold Unit 18",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Gold Unit 19",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Gold Unit 20",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Gold Unit 21",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Gold Unit 22",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Gold Unit 23",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Gold Unit 24",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Gold Unit 25",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Gold Unit 26",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Gold Unit 27",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Gold Unit 28",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Gold Unit 29",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Gold Unit 30",
+        "uniqueTo": "Золотой Ковчег",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Silver Unit 1",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Silver Unit 2",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Silver Unit 3",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Silver Unit 4",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Silver Unit 5",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Silver Unit 6",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Silver Unit 7",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Silver Unit 8",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Silver Unit 9",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Silver Unit 10",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Silver Unit 11",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Silver Unit 12",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Silver Unit 13",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Silver Unit 14",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Silver Unit 15",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Silver Unit 16",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Silver Unit 17",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Silver Unit 18",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Silver Unit 19",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Silver Unit 20",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Silver Unit 21",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Silver Unit 22",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Silver Unit 23",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Silver Unit 24",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Silver Unit 25",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Silver Unit 26",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Silver Unit 27",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Silver Unit 28",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Silver Unit 29",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Silver Unit 30",
+        "uniqueTo": "Серебряный Совет",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Bronze Unit 1",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Bronze Unit 2",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Bronze Unit 3",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Bronze Unit 4",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Bronze Unit 5",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Bronze Unit 6",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Bronze Unit 7",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Bronze Unit 8",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Bronze Unit 9",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Bronze Unit 10",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Bronze Unit 11",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Bronze Unit 12",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Bronze Unit 13",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Bronze Unit 14",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Bronze Unit 15",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Bronze Unit 16",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Bronze Unit 17",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Bronze Unit 18",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Bronze Unit 19",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Bronze Unit 20",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Bronze Unit 21",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Bronze Unit 22",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Bronze Unit 23",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Bronze Unit 24",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Bronze Unit 25",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Bronze Unit 26",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Bronze Unit 27",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Bronze Unit 28",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Bronze Unit 29",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Bronze Unit 30",
+        "uniqueTo": "Бронзовый Город",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Gray Unit 1",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Gray Unit 2",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Gray Unit 3",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Gray Unit 4",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Gray Unit 5",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Gray Unit 6",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Gray Unit 7",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Gray Unit 8",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Gray Unit 9",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Gray Unit 10",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Gray Unit 11",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Gray Unit 12",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Gray Unit 13",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Gray Unit 14",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Gray Unit 15",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Gray Unit 16",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Gray Unit 17",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Gray Unit 18",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Gray Unit 19",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Gray Unit 20",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Gray Unit 21",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Gray Unit 22",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Gray Unit 23",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Gray Unit 24",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Gray Unit 25",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Gray Unit 26",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Gray Unit 27",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Gray Unit 28",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Gray Unit 29",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Gray Unit 30",
+        "uniqueTo": "Серая Республика",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "White Unit 1",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "White Unit 2",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "White Unit 3",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "White Unit 4",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "White Unit 5",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "White Unit 6",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "White Unit 7",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "White Unit 8",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "White Unit 9",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "White Unit 10",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "White Unit 11",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "White Unit 12",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "White Unit 13",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "White Unit 14",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "White Unit 15",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "White Unit 16",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "White Unit 17",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "White Unit 18",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "White Unit 19",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "White Unit 20",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "White Unit 21",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "White Unit 22",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "White Unit 23",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "White Unit 24",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "White Unit 25",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "White Unit 26",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "White Unit 27",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "White Unit 28",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "White Unit 29",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "White Unit 30",
+        "uniqueTo": "Белый Антенат",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Black Unit 1",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Black Unit 2",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Black Unit 3",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Black Unit 4",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Black Unit 5",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Black Unit 6",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Black Unit 7",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Black Unit 8",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Black Unit 9",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Black Unit 10",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Black Unit 11",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Black Unit 12",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Black Unit 13",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Black Unit 14",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Black Unit 15",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Black Unit 16",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Black Unit 17",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Black Unit 18",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Black Unit 19",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Black Unit 20",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Black Unit 21",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Black Unit 22",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Black Unit 23",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Black Unit 24",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Black Unit 25",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Black Unit 26",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Black Unit 27",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Black Unit 28",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Black Unit 29",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Black Unit 30",
+        "uniqueTo": "Чёрный Пакт",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Ivory Unit 1",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Ivory Unit 2",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Ivory Unit 3",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Ivory Unit 4",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Ivory Unit 5",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Ivory Unit 6",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Ivory Unit 7",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Ivory Unit 8",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Ivory Unit 9",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Ivory Unit 10",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Ivory Unit 11",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Ivory Unit 12",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Ivory Unit 13",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Ivory Unit 14",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Ivory Unit 15",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Ivory Unit 16",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Ivory Unit 17",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Ivory Unit 18",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Ivory Unit 19",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Ivory Unit 20",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Ivory Unit 21",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Ivory Unit 22",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Ivory Unit 23",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Ivory Unit 24",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Ivory Unit 25",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Ivory Unit 26",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Ivory Unit 27",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Ivory Unit 28",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Ivory Unit 29",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Ivory Unit 30",
+        "uniqueTo": "Слоновая Династия",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Azure Unit 1",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Azure Unit 2",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Azure Unit 3",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Azure Unit 4",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Azure Unit 5",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Azure Unit 6",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Azure Unit 7",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Azure Unit 8",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Azure Unit 9",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Azure Unit 10",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Azure Unit 11",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Azure Unit 12",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Azure Unit 13",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Azure Unit 14",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Azure Unit 15",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Azure Unit 16",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Azure Unit 17",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Azure Unit 18",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Azure Unit 19",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Azure Unit 20",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Azure Unit 21",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Azure Unit 22",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Azure Unit 23",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Azure Unit 24",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Azure Unit 25",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Azure Unit 26",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Azure Unit 27",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Azure Unit 28",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Azure Unit 29",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Azure Unit 30",
+        "uniqueTo": "Лазурный Шпиль",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    },
+    {
+        "name": "Violet Unit 1",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 15,
+        "strength": 6,
+        "replaces": "Воин"
+    },
+    {
+        "name": "Violet Unit 2",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 19,
+        "strength": 7,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Violet Unit 3",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 23,
+        "strength": 8
+    },
+    {
+        "name": "Violet Unit 4",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 27,
+        "strength": 9
+    },
+    {
+        "name": "Violet Unit 5",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 31
+    },
+    {
+        "name": "Violet Unit 6",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 35,
+        "strength": 11
+    },
+    {
+        "name": "Violet Unit 7",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 39,
+        "strength": 12,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Violet Unit 8",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 43,
+        "strength": 13
+    },
+    {
+        "name": "Violet Unit 9",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 47,
+        "strength": 14
+    },
+    {
+        "name": "Violet Unit 10",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 51
+    },
+    {
+        "name": "Violet Unit 11",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 55,
+        "strength": 16
+    },
+    {
+        "name": "Violet Unit 12",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 59,
+        "strength": 17,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Violet Unit 13",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 63,
+        "strength": 6
+    },
+    {
+        "name": "Violet Unit 14",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 67,
+        "strength": 7
+    },
+    {
+        "name": "Violet Unit 15",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 71
+    },
+    {
+        "name": "Violet Unit 16",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 75,
+        "strength": 9
+    },
+    {
+        "name": "Violet Unit 17",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Ranged",
+        "movement": 3,
+        "cost": 79,
+        "strength": 10,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Violet Unit 18",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Scout",
+        "movement": 4,
+        "cost": 83,
+        "strength": 11
+    },
+    {
+        "name": "Violet Unit 19",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Siege",
+        "movement": 2,
+        "cost": 87,
+        "strength": 12
+    },
+    {
+        "name": "Violet Unit 20",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 91
+    },
+    {
+        "name": "Violet Unit 21",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 95,
+        "strength": 14
+    },
+    {
+        "name": "Violet Unit 22",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Ranged",
+        "movement": 2,
+        "cost": 99,
+        "strength": 15,
+        "rangedStrength": 6,
+        "range": 2
+    },
+    {
+        "name": "Violet Unit 23",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Scout",
+        "movement": 3,
+        "cost": 103,
+        "strength": 16
+    },
+    {
+        "name": "Violet Unit 24",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Siege",
+        "movement": 4,
+        "cost": 107,
+        "strength": 17
+    },
+    {
+        "name": "Violet Unit 25",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 2,
+        "cost": 111
+    },
+    {
+        "name": "Violet Unit 26",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 3,
+        "cost": 115,
+        "strength": 7
+    },
+    {
+        "name": "Violet Unit 27",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Ranged",
+        "movement": 4,
+        "cost": 119,
+        "strength": 8,
+        "rangedStrength": 11,
+        "range": 2
+    },
+    {
+        "name": "Violet Unit 28",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Scout",
+        "movement": 2,
+        "cost": 123,
+        "strength": 9
+    },
+    {
+        "name": "Violet Unit 29",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Siege",
+        "movement": 3,
+        "cost": 127,
+        "strength": 10
+    },
+    {
+        "name": "Violet Unit 30",
+        "uniqueTo": "Фиолетовая Тень",
+        "unitType": "Melee",
+        "movement": 4,
+        "cost": 131
+    }
+]

@@ -1,0 +1,489 @@
+
+game.png
+size: 1024, 1024
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+BuildingIcons/Gray Hall
+  rotate: false
+  xy: 420, 764
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Farm
+  rotate: false
+  xy: 4, 556
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Road
+  rotate: false
+  xy: 420, 348
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationIcons/Gray Republic
+  rotate: false
+  xy: 420, 240
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Багровый Щит
+  rotate: false
+  xy: 140, 32
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Белый Антенат
+  rotate: false
+  xy: 628, 520
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Бирюзовый Орден
+  rotate: false
+  xy: 248, 32
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Бордовый Ансамбль
+  rotate: false
+  xy: 628, 412
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Бронзовый Город
+  rotate: false
+  xy: 420, 132
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Жёлтое Королевство
+  rotate: false
+  xy: 528, 240
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Зелёный Союз
+  rotate: false
+  xy: 528, 132
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Золотой Ковчег
+  rotate: false
+  xy: 764, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Индиго Пакт
+  rotate: false
+  xy: 356, 24
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Коралловый Сад
+  rotate: false
+  xy: 464, 24
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Красная Республика
+  rotate: false
+  xy: 572, 24
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Лазурная Империя
+  rotate: false
+  xy: 636, 304
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Лазурный Шпиль
+  rotate: false
+  xy: 636, 196
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Лаймовая Лига
+  rotate: false
+  xy: 764, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Лососёвый Приют
+  rotate: false
+  xy: 736, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Малиновый Круг
+  rotate: false
+  xy: 744, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Оранжевая Федерация
+  rotate: false
+  xy: 744, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Пурпурный Дом
+  rotate: false
+  xy: 844, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Blue
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Bronze
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Crimson
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Gold
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Gray
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Green
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Ivory
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Lime
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Navy
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Orange
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-Violet
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Светлый-White
+  rotate: false
+  xy: 852, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Серая Республика
+  rotate: false
+  xy: 852, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Серебряный Совет
+  rotate: false
+  xy: 744, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Синяя Держава
+  rotate: false
+  xy: 852, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Слоновая Династия
+  rotate: false
+  xy: 872, 728
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмно-синий Клан
+  rotate: false
+  xy: 872, 620
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Azure
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Black
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Coral
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Cyan
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Indigo
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Magenta
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Maroon
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Purple
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Red
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Salmon
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Silver
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Teal
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Тёмный-Yellow
+  rotate: false
+  xy: 680, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Фиолетовая Тень
+  rotate: false
+  xy: 788, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Чёрный Пакт
+  rotate: false
+  xy: 896, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Gray Code
+  rotate: false
+  xy: 212, 764
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+PolicyIcons/Gray Unity
+  rotate: false
+  xy: 420, 556
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ReligionIcons/Grayism
+  rotate: false
+  xy: 212, 140
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ResourceIcons/Gray Ore
+  rotate: false
+  xy: 4, 140
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ResourceIcons/Жёлтый куб
+  rotate: false
+  xy: 872, 548
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Красный куб
+  rotate: false
+  xy: 944, 548
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Синий куб
+  rotate: false
+  xy: 952, 476
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+SpecialistIcons/Gray Worker
+  rotate: false
+  xy: 628, 764
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+StatIcons/Faith
+  rotate: false
+  xy: 4, 764
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+TechIcons/Gray Science
+  rotate: false
+  xy: 212, 348
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Gray Guard
+  rotate: false
+  xy: 212, 556
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Воин
+  rotate: false
+  xy: 4, 4
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitIcons/Поселенец
+  rotate: false
+  xy: 628, 628
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitIcons/Рабочий
+  rotate: false
+  xy: 836, 836
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Gray Discipline
+  rotate: false
+  xy: 4, 348
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,227 @@
+[
+    {
+        "name": "Domination",
+        "victoryScreenHeader": "Capture all capitals!",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Победа!",
+        "defeatString": "Поражение."
+    },
+    {
+        "name": "Victory-Red",
+        "victoryScreenHeader": "Победа цвета Red",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Красная Республика торжествует!",
+        "defeatString": "Цвет Red угас."
+    },
+    {
+        "name": "Victory-Orange",
+        "victoryScreenHeader": "Победа цвета Orange",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Оранжевая Федерация торжествует!",
+        "defeatString": "Цвет Orange угас."
+    },
+    {
+        "name": "Victory-Yellow",
+        "victoryScreenHeader": "Победа цвета Yellow",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Жёлтое Королевство торжествует!",
+        "defeatString": "Цвет Yellow угас."
+    },
+    {
+        "name": "Victory-Lime",
+        "victoryScreenHeader": "Победа цвета Lime",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Лаймовая Лига торжествует!",
+        "defeatString": "Цвет Lime угас."
+    },
+    {
+        "name": "Victory-Green",
+        "victoryScreenHeader": "Победа цвета Green",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Зелёный Союз торжествует!",
+        "defeatString": "Цвет Green угас."
+    },
+    {
+        "name": "Victory-Teal",
+        "victoryScreenHeader": "Победа цвета Teal",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Бирюзовый Орден торжествует!",
+        "defeatString": "Цвет Teal угас."
+    },
+    {
+        "name": "Victory-Cyan",
+        "victoryScreenHeader": "Победа цвета Cyan",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Лазурная Империя торжествует!",
+        "defeatString": "Цвет Cyan угас."
+    },
+    {
+        "name": "Victory-Blue",
+        "victoryScreenHeader": "Победа цвета Blue",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Синяя Держава торжествует!",
+        "defeatString": "Цвет Blue угас."
+    },
+    {
+        "name": "Victory-Navy",
+        "victoryScreenHeader": "Победа цвета Navy",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Тёмно-синий Клан торжествует!",
+        "defeatString": "Цвет Navy угас."
+    },
+    {
+        "name": "Victory-Indigo",
+        "victoryScreenHeader": "Победа цвета Indigo",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Индиго Пакт торжествует!",
+        "defeatString": "Цвет Indigo угас."
+    },
+    {
+        "name": "Victory-Purple",
+        "victoryScreenHeader": "Победа цвета Purple",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Пурпурный Дом торжествует!",
+        "defeatString": "Цвет Purple угас."
+    },
+    {
+        "name": "Victory-Magenta",
+        "victoryScreenHeader": "Победа цвета Magenta",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Малиновый Круг торжествует!",
+        "defeatString": "Цвет Magenta угас."
+    },
+    {
+        "name": "Victory-Crimson",
+        "victoryScreenHeader": "Победа цвета Crimson",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Багровый Щит торжествует!",
+        "defeatString": "Цвет Crimson угас."
+    },
+    {
+        "name": "Victory-Maroon",
+        "victoryScreenHeader": "Победа цвета Maroon",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Бордовый Ансамбль торжествует!",
+        "defeatString": "Цвет Maroon угас."
+    },
+    {
+        "name": "Victory-Coral",
+        "victoryScreenHeader": "Победа цвета Coral",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Коралловый Сад торжествует!",
+        "defeatString": "Цвет Coral угас."
+    },
+    {
+        "name": "Victory-Salmon",
+        "victoryScreenHeader": "Победа цвета Salmon",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Лососёвый Приют торжествует!",
+        "defeatString": "Цвет Salmon угас."
+    },
+    {
+        "name": "Victory-Gold",
+        "victoryScreenHeader": "Победа цвета Gold",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Золотой Ковчег торжествует!",
+        "defeatString": "Цвет Gold угас."
+    },
+    {
+        "name": "Victory-Silver",
+        "victoryScreenHeader": "Победа цвета Silver",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Серебряный Совет торжествует!",
+        "defeatString": "Цвет Silver угас."
+    },
+    {
+        "name": "Victory-Bronze",
+        "victoryScreenHeader": "Победа цвета Bronze",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Бронзовый Город торжествует!",
+        "defeatString": "Цвет Bronze угас."
+    },
+    {
+        "name": "Victory-Gray",
+        "victoryScreenHeader": "Победа цвета Gray",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Серая Республика торжествует!",
+        "defeatString": "Цвет Gray угас."
+    },
+    {
+        "name": "Victory-White",
+        "victoryScreenHeader": "Победа цвета White",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Белый Антенат торжествует!",
+        "defeatString": "Цвет White угас."
+    },
+    {
+        "name": "Victory-Black",
+        "victoryScreenHeader": "Победа цвета Black",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Чёрный Пакт торжествует!",
+        "defeatString": "Цвет Black угас."
+    },
+    {
+        "name": "Victory-Ivory",
+        "victoryScreenHeader": "Победа цвета Ivory",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Слоновая Династия торжествует!",
+        "defeatString": "Цвет Ivory угас."
+    },
+    {
+        "name": "Victory-Azure",
+        "victoryScreenHeader": "Победа цвета Azure",
+        "milestones": [
+            "Capture all capitals"
+        ],
+        "victoryString": "Лазурный Шпиль торжествует!",
+        "defeatString": "Цвет Azure угас."
+    }
+]

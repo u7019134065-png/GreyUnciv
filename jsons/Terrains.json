@@ -1,0 +1,303 @@
+[
+    {
+        "name": "Grassland",
+        "type": "Land",
+        "food": 2,
+        "movementCost": 1,
+        "RGB": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Ocean",
+        "type": "Water",
+        "movementCost": 1,
+        "RGB": [
+            64,
+            64,
+            96
+        ]
+    },
+    {
+        "name": "River",
+        "type": "TerrainFeature",
+        "occursOn": [
+            "Grassland"
+        ],
+        "food": 1,
+        "RGB": [
+            96,
+            96,
+            128
+        ],
+        "uniques": [
+            "Provides a fresh water source from adjacent tiles"
+        ]
+    },
+    {
+        "name": "Земля Red",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            220,
+            20,
+            60
+        ]
+    },
+    {
+        "name": "Земля Orange",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            255,
+            140,
+            0
+        ]
+    },
+    {
+        "name": "Земля Yellow",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            255,
+            215,
+            0
+        ]
+    },
+    {
+        "name": "Земля Lime",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            50,
+            205,
+            50
+        ]
+    },
+    {
+        "name": "Земля Green",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            34,
+            139,
+            34
+        ]
+    },
+    {
+        "name": "Земля Teal",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            0,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Земля Cyan",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            0,
+            206,
+            209
+        ]
+    },
+    {
+        "name": "Земля Blue",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            30,
+            144,
+            255
+        ]
+    },
+    {
+        "name": "Земля Navy",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            0,
+            0,
+            128
+        ]
+    },
+    {
+        "name": "Земля Indigo",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            75,
+            0,
+            130
+        ]
+    },
+    {
+        "name": "Земля Purple",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            128,
+            0,
+            128
+        ]
+    },
+    {
+        "name": "Земля Magenta",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            255,
+            0,
+            255
+        ]
+    },
+    {
+        "name": "Земля Crimson",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            220,
+            20,
+            60
+        ]
+    },
+    {
+        "name": "Земля Maroon",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            128,
+            0,
+            0
+        ]
+    },
+    {
+        "name": "Земля Coral",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            255,
+            127,
+            80
+        ]
+    },
+    {
+        "name": "Земля Salmon",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            250,
+            128,
+            114
+        ]
+    },
+    {
+        "name": "Земля Gold",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            255,
+            215,
+            0
+        ]
+    },
+    {
+        "name": "Земля Silver",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            192,
+            192,
+            192
+        ]
+    },
+    {
+        "name": "Земля Bronze",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            205,
+            127,
+            50
+        ]
+    },
+    {
+        "name": "Земля Gray",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            128,
+            128,
+            128
+        ]
+    },
+    {
+        "name": "Земля White",
+        "type": "Land",
+        "food": 1,
+        "production": 0,
+        "movementCost": 1,
+        "RGB": [
+            245,
+            245,
+            245
+        ]
+    },
+    {
+        "name": "Земля Black",
+        "type": "Land",
+        "food": 1,
+        "production": 1,
+        "movementCost": 1,
+        "RGB": [
+            20,
+            20,
+            20
+        ]
+    }
+]
